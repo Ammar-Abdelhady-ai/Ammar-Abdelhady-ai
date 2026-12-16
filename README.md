@@ -6,7 +6,7 @@
 
 I build and run the infrastructure that development teams ship to: AWS, Oracle Cloud and DigitalOcean provisioned with Terraform, apps on Kubernetes and Nomad, and monitoring that shows what's happening in production.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ammar_Abdelhady-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ammar-abdelhady-ab1b121b3/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ammar_Abdelhady-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ammarabdelhady/)
 [![Email](https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ammarabdelhady8@gmail.com)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-Spaces-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/MoRa2001/Job-Matcher-Intelligent)
 
@@ -147,6 +147,6 @@ My rules for every setup:
 <div align="center">
 
 **Hiring for DevOps, SRE or Platform work? Let's talk.**
-[LinkedIn](https://www.linkedin.com/in/ammar-abdelhady-ab1b121b3/) · [ammarabdelhady8@gmail.com](mailto:ammarabdelhady8@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/ammarabdelhady/) · [ammarabdelhady8@gmail.com](mailto:ammarabdelhady8@gmail.com)
 
 </div>
